@@ -19,7 +19,7 @@ import { PrimaryButtonComponent } from '../primary-button/primary-button.compone
     .header-box {
       background-color: #f1f5f9;       /* bg-slate-100 */
       padding: 12px 16px;              /* py-3 px-4 */
-      box-shadow: 0 4px 6px rgba(0,0,0,0.1);  /* shadow-md */
+      box-shadow: 0 4px 6px rgba(98, 95, 95, 0.1);  /* shadow-md */
       
       display: flex;                   /* flex */
       justify-content: space-between;  /* justify-between */

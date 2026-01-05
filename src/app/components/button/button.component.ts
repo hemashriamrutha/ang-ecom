@@ -21,7 +21,7 @@ import { Component, Input, Output, EventEmitter } from '@angular/core';
     }
 
     .normal-btn:hover {
-      background-color: #e2e8f0; /* hover:bg-slate-200 */
+      background-color: #7da2d2ff; /* hover:bg-slate-200 */
     }
 
     .text-md {
